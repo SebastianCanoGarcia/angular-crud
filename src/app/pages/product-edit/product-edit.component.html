@@ -1,0 +1,49 @@
+<div class="page-wrapper">
+  <div class="form-card">
+
+    <h2>Editar producto</h2>
+    <p class="subtitle">Actualiza la información del producto</p>
+
+    <form (ngSubmit)="save()">
+
+      <div class="mb-3">
+        <label>Nombre</label>
+        <input
+          class="form-control"
+          [(ngModel)]="product.name"
+          name="name"
+          placeholder="Nombre del producto"
+          required
+        >
+      </div>
+
+      <div class="mb-4">
+        <label>Precio</label>
+        <input
+          type="number"
+          class="form-control"
+          [(ngModel)]="product.price"
+          name="price"
+          placeholder="0.00"
+          required
+        >
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-warning">
+          Actualizar producto
+        </button>
+
+        <button
+          type="button"
+          class="btn btn-outline-secondary"
+          routerLink="/products"
+        >
+          Volver
+        </button>
+      </div>
+
+    </form>
+
+  </div>
+</div>

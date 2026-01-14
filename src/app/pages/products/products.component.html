@@ -1,0 +1,38 @@
+<div class="container mt-4">
+  <ng-container *ngIf="!loading&&products&&products.length">
+    <div class="d-flex justify-content-between mb-3">
+      <h2>Productos</h2>
+      <button class="btn btn-danger" (click)="logout()">Salir</button>
+    </div>
+
+    <a class="btn btn-primary mb-3" routerLink="/products/create">Nuevo Producto</a>
+    <table class="table table-bordered table-striped">
+      <thead class="table-dark">
+        <tr>
+          <th>ID</th>
+          <th>Nombre</th>
+          <th>Precio</th>
+          <th></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let p of products">
+          <td>{{ p.id }}</td>
+          <td>{{ p.name }}</td>
+          <td>{{ p.price }} €</td>
+          <td width="180">
+            <a class="btn btn-warning btn-sm" [routerLink]="['/products/edit', p.id+'']">Editar</a>
+            <button class="btn btn-danger btn-sm" (click)="delete(p.id)">Eliminar</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </ng-container>
+
+  <!-- Bloque alternativo -->
+  <ng-container *ngIf="!products.length">
+    <div class="text-center mt-4">
+      <p>Cargando productos...</p>
+    </div>
+  </ng-container>
+</div>

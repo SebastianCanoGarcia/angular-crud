@@ -1,0 +1,70 @@
+.products-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  font-weight: 700;
+}
+
+button.add-btn {
+  padding: 10px 15px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button.add-btn:hover {
+  background: #0056b3;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+table thead {
+  background: #f5f5f5;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: center;
+}
+
+button.edit-btn {
+  background: #ffc107;
+  border: none;
+  padding: 7px 12px;
+  color: #000;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button.delete-btn {
+  background: #dc3545;
+  border: none;
+  padding: 7px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button.edit-btn:hover {
+  background: #e0a800;
+}
+
+button.delete-btn:hover {
+  background: #bd2130;
+}
